@@ -2,7 +2,6 @@
 import Banner from './Components/Banner/banner'
 import Navbar from './Components/Header/Header'
 import Header from './Components/Header/Header'
-import Quiz from './Components/Quizes/Quizes'
 import CharactersSection from './Components/Personagens/CardSection'
 import Filtro from './Components/Fltro/Filtro'
 import Sobre from './Components/Sobre/Sobre'
