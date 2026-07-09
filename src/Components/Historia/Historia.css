@@ -1,0 +1,20 @@
+.historia-container {
+  display: flex;
+  flex-direction: column;
+  margin-top: 50px;
+align-items: center;
+
+}
+ 
+h1 {
+  color: brown;
+}
+p{
+  margin-bottom: 20px;
+  color: rgba(255, 255, 255, 0.897);
+}
+
+.historia-container p {
+
+color: rgba(250, 235, 215, 0.89);
+}

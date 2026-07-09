@@ -1,0 +1,91 @@
+.card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+ 
+}
+
+.card-imagem {
+  width: 200px;
+   margin-top: 10px;
+    max-width: 90%;
+}
+
+.imagem-ciclope {
+
+    margin-top: 30px;
+    width: 260px;
+    max-width: 90%;
+}
+.imagem-wolwerine {
+
+    width: 360px;
+     max-width: 90%;
+}
+.imagem-wendigo {
+
+    margin-top: 30px;
+    width: 270px;
+     max-width: 90%;
+}
+.imagem-tempestade {
+
+    margin-top: 30px;
+    width: 380px;
+     max-width: 90%;
+}
+.imagem-magneto {
+
+    margin-top: 30px;
+    width: 300px;
+     max-width: 90%;
+}
+
+.imagem-mistica {
+
+    margin-top: 30px;
+    width: 200px;
+     max-width: 90%;
+}
+
+.imagem-deadpool {
+
+    margin-top: 30px;
+    width: 430px;
+     max-width: 90%;
+}
+
+
+
+.imagem-apocalipse {
+
+    margin-top: 30px;
+    width: 300px;
+     max-width: 90%;
+}
+
+.imagem-gelo {
+
+    margin-top: 30px;
+    width: 350px;
+     max-width: 90%;
+}
+.imagem-emma {
+
+    margin: 30px;
+    width: 180px;
+     max-width: 90%;
+}
+.imagem-sinistro {
+
+    margin: 30px;
+    width: 300px;
+     max-width: 90%;
+}
+.imagem-bishop {
+
+    margin-top: 30px;
+    width: 300px;
+     max-width: 90%;
+}

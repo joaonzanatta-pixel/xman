@@ -1,0 +1,56 @@
+.sobre-titulo {
+
+    color: #E24B4A;
+    margin-left: 100px;
+}
+
+.sobre-texto {
+
+  
+    margin-left: 90px;
+    font-style: italic;
+    color: antiquewhite;
+    font-weight: 500;
+    margin-bottom: 50px;
+}
+
+hr {
+  border: none;
+  border-top: 2px solid #e63946;
+  width: 92%;
+  margin-left: 100px;
+}
+.sobre-container {
+  display: flex;
+    align-items: flex-start;
+  gap: 24px;
+  max-width: 100%;
+  overflow: hidden;
+}
+
+.sobre-imagem {
+  max-width: 200px;
+  width: 100%;
+  height: auto;
+  flex-shrink: 0;
+}
+
+.container-paragrafo {
+
+    max-width: 72%;
+}
+
+.sobre-imagem {
+  margin-top: 48px; 
+  max-width: 200px;
+}
+
+
+.xavier-img {
+  margin-top: 40px;
+    border-radius: 20px;
+  width: 400px;
+  height: 500px;
+  flex-shrink: 0;
+  margin-bottom: 40px;
+}

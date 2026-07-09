@@ -1,0 +1,25 @@
+.citacao { 
+
+    background-color: #252222;
+    margin-top: 50px;
+    margin-left: 100px;
+    margin-right: 100px;
+    padding: 25px;
+    border-radius: 10px;
+   
+
+}
+
+.citacao-txt { 
+
+    font-size: 1.5rem;
+    font-style: italic;
+    color: antiquewhite;
+
+}
+
+.citacao-fonte {
+
+    color: black;
+    font-weight: bold;
+}
